@@ -1,0 +1,51 @@
+import {
+  type Transaction,
+  TransactionStatus,
+} from "../../../shared/types/transaction";
+
+export const transactions: Transaction[] = [
+  {
+    id: "1",
+    stan: "123456",
+    cardNumber: "****1111",
+    amount: 100,
+    currency: "USD",
+    status: TransactionStatus.APPROVED,
+    createdAt: "2026-06-21T09:20:00+07:00",
+    merchantName: "Coffee House",
+    responseCode: "00",
+  },
+  {
+    id: "2",
+    stan: "123457",
+    cardNumber: "****2222",
+    amount: 250,
+    currency: "USD",
+    status: TransactionStatus.DECLINED,
+    createdAt: "2026-06-21T10:05:00+07:00",
+    merchantName: "Tech Store",
+    responseCode: "51",
+  },
+  {
+    id: "3",
+    stan: "123458",
+    cardNumber: "****3333",
+    amount: 89,
+    currency: "USD",
+    status: TransactionStatus.AUTHORIZED,
+    createdAt: "2026-06-21T11:12:00+07:00",
+    merchantName: "Hotel Demo",
+    responseCode: "00",
+  },
+  {
+    id: "4",
+    stan: "123459",
+    cardNumber: "****4444",
+    amount: 420,
+    currency: "USD",
+    status: TransactionStatus.CAPTURED,
+    createdAt: "2026-06-21T12:40:00+07:00",
+    merchantName: "Airline Demo",
+    responseCode: "00",
+  },
+];
